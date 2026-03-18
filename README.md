@@ -25,6 +25,7 @@ Pour faire tourner ce projet sur votre machine, vous aurez besoin de :
 2. Installez les bibliotheques requises en ouvrant votre terminal a la racine du projet :
    ```bash
    pip install discord.py streamlit pandas plotly python-dotenv
+    ```
 
 ## Comment lancer le projet ?
 
@@ -35,6 +36,7 @@ Dans votre premier terminal, assurez-vous d'etre a la racine du projet et execut
 projet :
     ```bash
     python bot/bot.py
+    ```
 
 
 **2. Lancer le Dashboard Web (La visualisation)**
@@ -43,3 +45,4 @@ Laissez le premier terminal tourner. Ouvrez un second terminal, placez-vous egal
 projet :
     ```bash
     streamlit run dashboard/app.py
+    ```
