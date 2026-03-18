@@ -41,5 +41,5 @@ projet :
 Laissez le premier terminal tourner. Ouvrez un second terminal, placez-vous egalement a la racine du projet, et executez :
 
 projet :
-    ```Bash
+    ```bash
     streamlit run dashboard/app.py
