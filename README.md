@@ -34,15 +34,15 @@ Le projet est compose de deux scripts
 **1. Lancer le Bot Discord (La collecte de donnees)**
 Dans votre premier terminal, assurez-vous d'etre a la racine du projet et executez la commande suivante :
 projet :
-    ```bash
+```bash
     python bot/bot.py
-    ```
+```
 
 
 **2. Lancer le Dashboard Web (La visualisation)**
 Laissez le premier terminal tourner. Ouvrez un second terminal, placez-vous egalement a la racine du projet, et executez :
 
 projet :
-    ```bash
+```bash
     streamlit run dashboard/app.py
-    ```
+```
