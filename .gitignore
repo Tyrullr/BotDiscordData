@@ -1,0 +1,18 @@
+# Fichiers de configuration secrets
+.env
+
+# Environnement virtuel Python
+.venv/
+venv/
+env/
+
+# Base de donnees locale
+data/*.db
+*.db
+
+# Fichiers compiles Python
+__pycache__/
+*.pyc
+
+# Fichiers specifiques a des outils
+.streamlit/
